@@ -17,17 +17,17 @@ jobs:
       sha: ${{ steps.release.outputs['packages/bot--sha'] }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
 
       - id: token
-        uses: tibdex/github-app-token@v2
+        uses: tibdex/github-app-token@v2.1.0
         with:
           app_id: ${{ secrets.HIGUCHI_ICHIYO_APP_ID }}
           private_key: ${{ secrets.HIGUCHI_ICHIYO_PRIVATE_KEY }}
 
-      - uses: googleapis/release-please-action@v5
+      - uses: googleapis/release-please-action@v5.0.0
         id: release
         with:
           token: ${{ steps.token.outputs.token }}

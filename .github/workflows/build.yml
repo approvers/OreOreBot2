@@ -15,8 +15,8 @@ jobs:
     name: Build OreOreBot2
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@v6
+      - uses: actions/checkout@v7.0.1
+      - uses: pnpm/action-setup@v6.1.1
 
       - name: Install packages
         run: pnpm install --frozen-lockfile
@@ -28,8 +28,8 @@ jobs:
     name: eslint
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@v6
+      - uses: actions/checkout@v7.0.1
+      - uses: pnpm/action-setup@v6.1.1
       - name: Install packages
         run: pnpm install --frozen-lockfile
 
@@ -40,8 +40,8 @@ jobs:
     name: license-checker
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@v6
+      - uses: actions/checkout@v7.0.1
+      - uses: pnpm/action-setup@v6.1.1
       - name: Install packages
         run: pnpm install --frozen-lockfile
       - name: license-checker
