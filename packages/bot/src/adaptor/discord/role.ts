@@ -44,7 +44,9 @@ export class DiscordRoleManager implements RoleManager, RoleRepository {
     const { roles } = guild;
     await roles.create({
       name: roleName,
-      color: `#${roleColor}`,
+      colors: {
+        primaryColor: `#${roleColor}`,
+      },
       reason: `"${createSenderName}" に頼まれたよ`
     });
   }
